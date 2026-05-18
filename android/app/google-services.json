@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342413789711",
+    "project_id": "uocproducto4syntax2",
+    "storage_bucket": "uocproducto4syntax2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342413789711:android:326088747f0e1cd00d717a",
+        "android_client_info": {
+          "package_name": "com.syntax2.producto4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYYHBgasxj6R9JgZSXGldxGFjYB6-CXhI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

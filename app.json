@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Syntax2 - BasketTech",
-    "slug": "syntax2-baskettech",
+    "slug": "syntax2-producto4",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -17,21 +17,24 @@
     ],
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.syntax2.baskettech"
+      "bundleIdentifier": "com.syntax2.producto4"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.syntax2.baskettech"
+      "package": "com.syntax2.producto4",
+      "googleServicesFile": "./google-services.json"
     },
     "web": {
       "bundler": "metro",
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      "expo-video"
+      "expo-video",
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging"
     ]
   }
 }

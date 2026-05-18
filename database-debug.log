@@ -1,0 +1,26 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by akka.util.Unsafe (file:/Users/alejandro/.cache/firebase/emulators/firebase-database-emulator-v4.11.2.jar)
+WARNING: Please consider reporting this to the maintainers of class akka.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+02:45:28.188 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+02:45:28.261 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000
+02:45:33.081 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO com.firebase.core.namespace.NamespaceActor - fake-server successfully activated FBKV (SurveyIdle(0)) wait: 50ms, init: 0ms
+02:45:33.100 [NamespaceSystem-blocking-namespace-operation-dispatcher-7] INFO com.firebase.core.namespace.StateManager - Namespace fake-server status Active to Active
+02:45:33.112 [FirebaseWorkerPool-1-2] WARN com.firebase.core.persistence.backend.dummy.EmulatorMetadataPersistence - Multiple projectIds are not recommended in single project mode. Requested 
+namespace uocproducto4syntax2-default-rtdb, but the emulator is configured for fake-server. To 
+opt-out of single project mode add/set the singleProjectMode: false property in 
+the firebase.json emulators config. 
+02:45:33.114 [NamespaceSystem-akka.actor.default-dispatcher-6] INFO com.firebase.core.namespace.NamespaceActor - uocproducto4syntax2-default-rtdb successfully activated FBKV (SurveyIdle(0)) wait: 1ms, init: 0ms
+02:45:33.116 [NamespaceSystem-blocking-namespace-operation-dispatcher-7] INFO com.firebase.core.namespace.StateManager - Namespace uocproducto4syntax2-default-rtdb status Active to Active
+02:45:49.709 [FirebaseWorkerPool-1-4] WARN com.firebase.core.persistence.backend.dummy.EmulatorMetadataPersistence - Multiple projectIds are not recommended in single project mode. Requested 
+namespace uocproducto4syntax2, but the emulator is configured for uocproducto4syntax2-default-rtdb,fake-server. To 
+opt-out of single project mode add/set the singleProjectMode: false property in 
+the firebase.json emulators config. 
+02:45:49.711 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO com.firebase.core.namespace.NamespaceActor - uocproducto4syntax2 successfully activated FBKV (SurveyIdle(0)) wait: 1ms, init: 0ms
+02:46:15.759 [NamespaceSystem-blocking-namespace-operation-dispatcher-14] INFO com.firebase.core.stats.EventAuditLog - {"eventId":"GdVF5Ck2Hqy++3i44lD6xBoLtIM=","namespace":"uocproducto4syntax2","projectNumber":"123456789","eventType":"google.firebase.database.ref.v1.written","flowName":"projects/uocproducto4syntax2/topics/us-central1-enviarNotificacionPush-0","resource":"projects/_/instances/uocproducto4syntax2/refs/notificaciones/-OsnOT9fNzoDRVPH2TnB","evaluationTimestamp":"2026-05-17T00:46:15.743Z","stage":"TRIGGERED"}
+03:53:59.340 [Thread-0] INFO com.firebase.server.forge.App$ - Attempting graceful shutdown.
+03:53:59.346 [NamespaceSystem-akka.actor.default-dispatcher-19] INFO com.firebase.core.namespace.Terminator$Terminator - 3 actors left to terminate: uocproducto4syntax2, fake-server, uocproducto4syntax2-default-rtdb
+03:53:59.349 [NamespaceSystem-akka.actor.default-dispatcher-19] INFO com.firebase.core.namespace.NamespaceActor - stopped namespace actor for uocproducto4syntax2
+03:53:59.349 [NamespaceSystem-akka.actor.default-dispatcher-24] INFO com.firebase.core.namespace.NamespaceActor - stopped namespace actor for fake-server
+03:53:59.349 [NamespaceSystem-akka.actor.default-dispatcher-26] INFO com.firebase.core.namespace.NamespaceActor - stopped namespace actor for uocproducto4syntax2-default-rtdb
+03:53:59.351 [Thread-0] INFO com.firebase.server.forge.App$ - Graceful shutdown complete.
